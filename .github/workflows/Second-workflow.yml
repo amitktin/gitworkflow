@@ -8,6 +8,7 @@ jobs:
         run: echo Welcome in github action
   bye-job:
     runs-on: ubuntu-latest
+    steps:
       - name: "Bye Github Action"
         run: echo Bye github action
    
