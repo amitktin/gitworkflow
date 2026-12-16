@@ -7,6 +7,7 @@ jobs:
       - name: "Welcome"
         run: echo Welcome in github action"
   bye-job:
+    runs-on: ubuntu-latest
       - name: Bye Github Action
         run: echo "Bye githib action"
    
