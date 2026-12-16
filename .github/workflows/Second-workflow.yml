@@ -5,9 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Welcome"
-        run: echo Welcome in github action"
+        run: echo Welcome in github action
   bye-job:
     runs-on: ubuntu-latest
       - name: "Bye Github Action"
-        run: echo "Bye github action"
+        run: echo Bye github action
    
