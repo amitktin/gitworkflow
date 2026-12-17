@@ -1,0 +1,13 @@
+name:
+on: push
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code from repository
+        uses: actions/checkout@v4
+      - name: html file validation
+        run: test -f index.html&& echo "File exists" || echo "File does not exist"
+      - name: script file validation
+        run: test -f script.js&& echo "File exists" || echo "File does not exist"
+        
